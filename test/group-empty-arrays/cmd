@@ -1,0 +1,5 @@
+set -e
+JSON="node ../../lib/json.js"
+printf '[]\n[ \t ]\n[]\n' | $JSON -g -o json-0
+printf '[]\n[1,[]]\n[]\n[["]["]]\n[]\n' | $JSON -g -o json-0
+printf '[]\r\n[{"n":1}]\r\n[]\r\n[{"n":2}]\r\n' | $JSON -ga n

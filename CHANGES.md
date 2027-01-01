@@ -2,6 +2,9 @@
 
 ## not yet released
 
+- Fix grouping newline-separated arrays with `-g` when one or more
+  arrays are empty. ([#53](https://github.com/trentm/json/issues/53))
+
 - **Backwards incompatible**: Drop official support for versions of node
   before v10. I don't intend to break things, but going forward I will only
   be testing on node v10 and later. That's actually a significant change
